@@ -280,9 +280,11 @@ struct $modify(EditorUI) {
     bool isTopLevel() {
         if (CCIMEDispatcher::sharedDispatcher()->hasDelegate()) return false;
 
-        if (auto handler = static_cast<CCKeyboardHandler*>(CCKeyboardDispatcher::get()->m_pDelegates->lastObject())) {
+        if (false) {
+
             // fix the pointer for comparison
-            return static_cast<CCKeyboardDelegate*>(this) == handler->m_pDelegate;
+            // return static_cast<CCKeyboardDelegate*>(this) == handler->m_pDelegate;
+
         }
 
         return true;
