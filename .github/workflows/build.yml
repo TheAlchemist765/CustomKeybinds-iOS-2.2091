@@ -8,11 +8,11 @@ on:
 jobs:
   build:
     name: iOS
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Build the mod
-        uses: geode-sdk/build-geode-mod@main
+        uses: geode-sdk/build-geode-mod-docker@v1
         with:
           target: iOS
       - name: Upload artifact
